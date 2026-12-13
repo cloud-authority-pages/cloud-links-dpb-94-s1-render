@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cloud-links-dpb-94-s1.onrender.com/sitemap.xml
+Sitemap: https://cloud-links-dpb-94-s1.onrender.com/local-business/sitemap.xml
